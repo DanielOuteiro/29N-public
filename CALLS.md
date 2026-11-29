@@ -1,8 +1,8 @@
 # Live Calls — Spain 29N General Election (2026-11-29)
 
 - **Genese (frozen model commitment):** `2026-11-29T17:50:05.402626Z` — `c9bd97d01e2b401bd611eaa37f1537136b414e14efd14d687dbf51f607d0f29c`
-- **Latest chain head:** `80e059d2c0dff969c079832930e162eaf097f7d265b8b18a3cfda5033198d188` (8170 total chained records)
-- **Market calls emitted:** **64** (62 currently active)
+- **Latest chain head:** `dac440c7f0d17673b21faeb3dcc65aa38716af81f9752fc635ff97d824f7c0bb` (8172 total chained records)
+- **Market calls emitted:** **65** (63 currently active)
 
 Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). Run `python3 verify_chain.py` to independently verify all SHA-256 hashes.
 
@@ -72,3 +72,4 @@ Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). R
 | 8155 | 21:15:12 | 22:15:12 | **CALL** | `ceuta-winner = PP` | 97.08% | `d643e5f0261e` |
 | 8166 | 21:19:02 | 22:19:02 | **CALL** | `junts-of-seats = 5` | 98.07% | `b836ab561f45` |
 | 8169 | 21:20:38 | 22:20:38 | **CALL** | `badajoz-winner = PP` | 97.78% | `80e059d2c0df` |
+| 8170 | 21:21:12 | 22:21:12 | **CALL** | `huelva-winner = PP` | 97.72% | `6ec2faed7808` |
