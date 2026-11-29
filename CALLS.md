@@ -1,8 +1,8 @@
 # Live Calls — Spain 29N General Election (2026-11-29)
 
 - **Genese (frozen model commitment):** `2026-11-29T17:50:05.402626Z` — `c9bd97d01e2b401bd611eaa37f1537136b414e14efd14d687dbf51f607d0f29c`
-- **Latest chain head:** `65dddb89e46d65521b3ece1ad688a237916417e8f3fb24b420daecfaa8ec08be` (8114 total chained records)
-- **Market calls emitted:** **60** (58 currently active)
+- **Latest chain head:** `439722c5b487112ef3eadc930325f7a1a8ea118838df1e9fe75f08c9baa9d4cf` (8117 total chained records)
+- **Market calls emitted:** **61** (59 currently active)
 
 Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). Run `python3 verify_chain.py` to independently verify all SHA-256 hashes.
 
@@ -68,3 +68,4 @@ Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). R
 | 8101 | 21:03:10 | 22:03:10 | **CALL** | `salf-wins-a-seat = No` | 97.53% | `f8bb30e52c77` |
 | 8102 | 21:07:02 | 22:07:02 | **CALL** | `erc-of-seats = 10-11` | 98.04% | `40c42c08a2d3` |
 | 8105 | 21:07:08 | 22:07:08 | **CALL** | `barcelona-2nd-place = ERC` | 97.69% | `574e0714ead5` |
+| 8116 | 21:09:09 | 22:09:09 | **CALL** | `seville-winner = PP` | 97.57% | `439722c5b487` |
