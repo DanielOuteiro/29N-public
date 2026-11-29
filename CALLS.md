@@ -1,8 +1,8 @@
 # Live Calls — Spain 29N General Election (2026-11-29)
 
 - **Genese (frozen model commitment):** `2026-11-29T17:50:05.402626Z` — `c9bd97d01e2b401bd611eaa37f1537136b414e14efd14d687dbf51f607d0f29c`
-- **Latest chain head:** `cd3153fbc70b4271a1a6760887cd75b3476812a4172789fc4cb5f4fb9c828349` (8002 total chained records)
-- **Market calls emitted:** **47** (47 currently active)
+- **Latest chain head:** `510ad217e19dd48d9497f6dd323e1825a02f767c72278b0c998c2c06b33597ce` (8009 total chained records)
+- **Market calls emitted:** **48** (46 currently active)
 
 Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). Run `python3 verify_chain.py` to independently verify all SHA-256 hashes.
 
@@ -55,3 +55,4 @@ Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). R
 | 7972 | 20:38:46 | 21:38:46 | **CALL** | `lleida-winner = PSOE` | 97.20% | `a67584bdbdb7` |
 | 7977 | 20:39:16 | 21:39:16 | **CALL** | `teruel-winner = PP` | 97.49% | `ed6e7a6b7cb9` |
 | 7997 | 20:43:11 | 21:43:11 | **CALL** | `pnv-of-seats = <4` | 97.55% | `03b682a323e5` |
+| 8003 | 20:44:47 | 21:44:47 | **WITHDRAWN** | `cca-wins-a-seat = Yes` | — | `80a4262bd81a` |
