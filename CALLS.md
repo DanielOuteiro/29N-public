@@ -1,8 +1,8 @@
 # Live Calls — Spain 29N General Election (2026-11-29)
 
 - **Genese (frozen model commitment):** `2026-11-29T17:50:05.402626Z` — `c9bd97d01e2b401bd611eaa37f1537136b414e14efd14d687dbf51f607d0f29c`
-- **Latest chain head:** `62cc95f0592b9697cb44d2d2778991b4d76986fe401f52d029ec41a95c995dae` (7779 total chained records)
-- **Market calls emitted:** **26** (26 currently active)
+- **Latest chain head:** `04e1fb3cdf38ece7407ed6b1dd2e9de1ee0867ddd55a7300cb670e206c592264` (7782 total chained records)
+- **Market calls emitted:** **27** (27 currently active)
 
 Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). Run `python3 verify_chain.py` to independently verify all SHA-256 hashes.
 
@@ -34,3 +34,4 @@ Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). R
 | 7774 | 20:19:07 | 21:19:07 | **CALL** | `malaga-winner = PP` | 97.47% | `280e8b85aadd` |
 | 7777 | 20:19:10 | 21:19:10 | **CALL** | `burgos-winner = PP` | 97.55% | `3349462355ae` |
 | 7778 | 20:19:10 | 21:19:10 | **CALL** | `cantabria-winner = PP` | 97.33% | `62cc95f0592b` |
+| 7781 | 20:20:34 | 21:20:34 | **CALL** | `albacete-winner = PP` | 97.82% | `04e1fb3cdf38` |
