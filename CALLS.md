@@ -1,8 +1,8 @@
 # Live Calls — Spain 29N General Election (2026-11-29)
 
 - **Genese (frozen model commitment):** `2026-11-29T17:50:05.402626Z` — `c9bd97d01e2b401bd611eaa37f1537136b414e14efd14d687dbf51f607d0f29c`
-- **Latest chain head:** `d167c89ad4020ebd6e75f1d376ac5f4e3773a2f9a6336bac4484375e87c27d79` (8041 total chained records)
-- **Market calls emitted:** **52** (50 currently active)
+- **Latest chain head:** `523a110bf37b49e472e7534215c640fc53ab9238109a772a16c27518d7018d59` (8047 total chained records)
+- **Market calls emitted:** **54** (52 currently active)
 
 Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). Run `python3 verify_chain.py` to independently verify all SHA-256 hashes.
 
@@ -60,3 +60,5 @@ Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). R
 | 8025 | 20:49:19 | 21:49:19 | **CALL** | `cuenca-winner = PP` | 97.36% | `6066b3d8880a` |
 | 8036 | 20:51:41 | 21:51:41 | **CALL** | `granada-winner = PP` | 97.43% | `222c4dc0ecd5` |
 | 8037 | 20:51:41 | 21:51:41 | **CALL** | `la-rioja-winner = PP` | 98.09% | `6148cfc7b7af` |
+| 8045 | 20:55:04 | 21:55:04 | **CALL** | `pp-vox-majority = Yes` | 98.07% | `0e3e8c8c83a0` |
+| 8046 | 20:55:04 | 21:55:04 | **CALL** | `psoe-gains-seats = No` | 98.07% | `523a110bf37b` |
