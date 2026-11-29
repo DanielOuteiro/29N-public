@@ -1,8 +1,8 @@
 # Live Calls — Spain 29N General Election (2026-11-29)
 
 - **Genese (frozen model commitment):** `2026-11-29T17:50:05.402626Z` — `c9bd97d01e2b401bd611eaa37f1537136b414e14efd14d687dbf51f607d0f29c`
-- **Latest chain head:** `b1d4aef02ef31046571ba2d81335764dd2e2b186b512f5de18e1b99c423cedbf` (8206 total chained records)
-- **Market calls emitted:** **66** (64 currently active)
+- **Latest chain head:** `5e95e709fec28c0520a3118e8a648743f5c4e74afd5cf99ef7dee3acd09a3478` (8209 total chained records)
+- **Market calls emitted:** **68** (66 currently active)
 
 Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). Run `python3 verify_chain.py` to independently verify all SHA-256 hashes.
 
@@ -74,3 +74,5 @@ Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). R
 | 8169 | 21:20:38 | 22:20:38 | **CALL** | `badajoz-winner = PP` | 97.78% | `80e059d2c0df` |
 | 8170 | 21:21:12 | 22:21:12 | **CALL** | `huelva-winner = PP` | 97.72% | `6ec2faed7808` |
 | 8184 | 21:27:13 | 22:27:13 | **CALL** | `vox-of-seats = <56` | 98.07% | `798a345323ca` |
+| 8207 | 21:37:17 | 22:37:17 | **CALL** | `pp-of-vote = 32-34%` | 98.07% | `b220aebb986b` |
+| 8208 | 21:37:17 | 22:37:17 | **CALL** | `psoe-of-vote = 28-30%` | 98.07% | `5e95e709fec2` |
