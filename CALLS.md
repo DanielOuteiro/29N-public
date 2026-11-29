@@ -1,8 +1,8 @@
 # Live Calls — Spain 29N General Election (2026-11-29)
 
 - **Genese (frozen model commitment):** `2026-11-29T17:50:05.402626Z` — `c9bd97d01e2b401bd611eaa37f1537136b414e14efd14d687dbf51f607d0f29c`
-- **Latest chain head:** `8ff1abece784fab738e8d20dfd6056a96d7cc797bdf06e405e28a5a93162d171` (7723 total chained records)
-- **Market calls emitted:** **21** (21 currently active)
+- **Latest chain head:** `295c571cea5de15220f9caaba3e8d93e948c2cf714dbe5e2996071cac24b5e74` (7745 total chained records)
+- **Market calls emitted:** **22** (22 currently active)
 
 Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). Run `python3 verify_chain.py` to independently verify all SHA-256 hashes.
 
@@ -29,3 +29,4 @@ Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). R
 | 7645 | 20:09:56 | 21:09:56 | **CALL** | `pontevedra-winner = PP` | 97.74% | `35bc6f304e3c` |
 | 7646 | 20:09:56 | 21:09:56 | **CALL** | `valladolid-winner = PP` | 97.61% | `a616782da6d1` |
 | 7709 | 20:14:48 | 21:14:48 | **CALL** | `girona-winner = PSOE` | 97.16% | `43b36a76cdc3` |
+| 7732 | 20:15:41 | 21:15:41 | **CALL** | `almeria-winner = PP` | 97.73% | `137471304a43` |
