@@ -1,8 +1,8 @@
 # Live Calls — Spain 29N General Election (2026-11-29)
 
 - **Genese (frozen model commitment):** `2026-11-29T17:50:05.402626Z` — `c9bd97d01e2b401bd611eaa37f1537136b414e14efd14d687dbf51f607d0f29c`
-- **Latest chain head:** `90c3556d0229a98f37d31081abca8a9b1e4af8894f07959105a6af5f80ad9bfa` (7975 total chained records)
-- **Market calls emitted:** **45** (45 currently active)
+- **Latest chain head:** `ed6e7a6b7cb9c72f53a72222502d3135ad087f294e9aae4a1d5dff5dd9e9c22b` (7978 total chained records)
+- **Market calls emitted:** **46** (46 currently active)
 
 Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). Run `python3 verify_chain.py` to independently verify all SHA-256 hashes.
 
@@ -53,3 +53,4 @@ Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). R
 | 7970 | 20:38:46 | 21:38:46 | **CALL** | `guadalajara-winner = PP` | 97.35% | `a33b83bdb842` |
 | 7971 | 20:38:46 | 21:38:46 | **CALL** | `huesca-winner = PP` | 97.33% | `5312f25d5d46` |
 | 7972 | 20:38:46 | 21:38:46 | **CALL** | `lleida-winner = PSOE` | 97.20% | `a67584bdbdb7` |
+| 7977 | 20:39:16 | 21:39:16 | **CALL** | `teruel-winner = PP` | 97.49% | `ed6e7a6b7cb9` |
