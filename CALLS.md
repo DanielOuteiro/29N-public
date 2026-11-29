@@ -1,9 +1,27 @@
 # Live Calls — Spain 29N General Election (2026-11-29)
 
 - **Genese (frozen model commitment):** `2026-11-29T17:50:05.402626Z` — `c9bd97d01e2b401bd611eaa37f1537136b414e14efd14d687dbf51f607d0f29c`
-- **Latest chain head:** `7ebe01e2bb8772f0f0cd63216bc6d2abf8e335dd80eca8ffcbbeca66a6f0dc27` (7436 total chained records)
-- **Market calls emitted:** **0** (0 currently active)
+- **Latest chain head:** `f8af989d7ba7924b8522b62611ea50fed8d642bb92e69795bd9350c7106ac8e2` (7588 total chained records)
+- **Market calls emitted:** **17** (17 currently active)
 
 Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). Run `python3 verify_chain.py` to independently verify all SHA-256 hashes.
 
-*Model initialized — waiting for first calls after 20:00 UTC (21:00 CET).*
+| # | UTC | CET (Madrid) | Action | Outcome Called | Lower Bound (`lim_inf`) | Chain Hash |
+| ---: | :---: | :---: | :---: | :--- | ---: | :--- |
+| 7464 | 20:07:36 | 21:07:36 | **CALL** | `3rd-place = Vox` | 98.07% | `61f099129d5e` |
+| 7465 | 20:07:36 | 21:07:36 | **CALL** | `a-coruna-winner = PP` | 98.07% | `18dc169c5fc0` |
+| 7466 | 20:07:36 | 21:07:36 | **CALL** | `adelante-andalucia-wins-a-seat = Yes` | 98.07% | `3027d22e67aa` |
+| 7467 | 20:07:36 | 21:07:36 | **CALL** | `avila-winner = PP` | 98.07% | `c09e1680343c` |
+| 7468 | 20:07:36 | 21:07:36 | **CALL** | `barcelona-winner = PSOE` | 97.25% | `527f1e78b8a3` |
+| 7469 | 20:07:36 | 21:07:36 | **CALL** | `gipuzkoa-winner = EH Bildu` | 98.07% | `1f55662e8b0b` |
+| 7470 | 20:07:36 | 21:07:36 | **CALL** | `lugo-winner = PP` | 98.07% | `0d5420fe9a76` |
+| 7471 | 20:07:36 | 21:07:36 | **CALL** | `ourense-winner = PP` | 98.07% | `6364f22babb1` |
+| 7472 | 20:07:36 | 21:07:36 | **CALL** | `podemos-of-seats = 0` | 97.76% | `68a61a5fb5ae` |
+| 7473 | 20:07:36 | 21:07:36 | **CALL** | `salamanca-winner = PP` | 98.07% | `8a371573fa92` |
+| 7474 | 20:07:36 | 21:07:36 | **CALL** | `segovia-winner = PP` | 98.07% | `4ad43b3c79e8` |
+| 7519 | 20:07:38 | 21:07:38 | **CALL** | `catalonia-winner = PSOE` | 97.46% | `a16f8a0ae7f7` |
+| 7520 | 20:07:38 | 21:07:38 | **CALL** | `soria-winner = PP` | 97.46% | `e862c1c4ba5a` |
+| 7556 | 20:07:41 | 21:07:41 | **CALL** | `avila-2nd-place = PSOE` | 97.39% | `c67420a1c132` |
+| 7557 | 20:07:41 | 21:07:41 | **CALL** | `tarragona-winner = PSOE` | 97.08% | `15da3698eae1` |
+| 7558 | 20:07:41 | 21:07:41 | **CALL** | `zamora-winner = PP` | 97.45% | `c30947bf0a7c` |
+| 7585 | 20:07:54 | 21:07:54 | **CALL** | `palencia-winner = PP` | 97.61% | `c699cdb17d0f` |
