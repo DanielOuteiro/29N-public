@@ -1,8 +1,8 @@
 # Live Calls — Spain 29N General Election (2026-11-29)
 
 - **Genese (frozen model commitment):** `2026-11-29T17:50:05.402626Z` — `c9bd97d01e2b401bd611eaa37f1537136b414e14efd14d687dbf51f607d0f29c`
-- **Latest chain head:** `2e99f0899ae7d67b2594f9bccce17b3b173e492ffc5a2ad6b717d1be2b61f46b` (7859 total chained records)
-- **Market calls emitted:** **35** (35 currently active)
+- **Latest chain head:** `a69746a2dd138f2d8b99db7cb9fa49b5bb5552d040a556be4d43a09ddae33e09` (7870 total chained records)
+- **Market calls emitted:** **36** (36 currently active)
 
 Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). Run `python3 verify_chain.py` to independently verify all SHA-256 hashes.
 
@@ -43,3 +43,4 @@ Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). R
 | 7818 | 20:21:17 | 21:21:17 | **CALL** | `toledo-2nd-place = PSOE` | 97.43% | `a1185373b1a2` |
 | 7847 | 20:25:29 | 21:25:29 | **CALL** | `balearic-islands-winner = PP` | 97.37% | `2be0be101bb0` |
 | 7850 | 20:25:32 | 21:25:32 | **CALL** | `valencia-winner = PP` | 97.16% | `2b61a39b4d87` |
+| 7864 | 20:27:20 | 21:27:20 | **CALL** | `cordoba-winner = PP` | 98.01% | `f2a2cd1394e9` |
