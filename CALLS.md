@@ -1,8 +1,8 @@
 # Live Calls — Spain 29N General Election (2026-11-29)
 
 - **Genese (frozen model commitment):** `2026-11-29T17:50:05.402626Z` — `c9bd97d01e2b401bd611eaa37f1537136b414e14efd14d687dbf51f607d0f29c`
-- **Latest chain head:** `be97247d6a6a9918e9df20d1a84528489a72f488cb9e245fc9777cfc29c43f9d` (8220 total chained records)
-- **Market calls emitted:** **71** (69 currently active)
+- **Latest chain head:** `b060101fc1f8a5bb89185193aa22d0010ef48f39bea6a4b166ecdb7b981d2552` (8221 total chained records)
+- **Market calls emitted:** **72** (70 currently active)
 
 Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). Run `python3 verify_chain.py` to independently verify all SHA-256 hashes.
 
@@ -79,3 +79,4 @@ Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). R
 | 8211 | 21:43:20 | 22:43:20 | **CALL** | `asturias-winner = PP` | 97.41% | `9c61e3b4649d` |
 | 8214 | 21:45:07 | 22:45:07 | **RECALL** | `cca-wins-a-seat = Yes` | 97.62% | `950351c5da19` |
 | 8219 | 21:51:07 | 22:51:07 | **CALL** | `melilla-winner = PSOE` | 97.59% | `be97247d6a6a` |
+| 8220 | 21:56:30 | 22:56:30 | **CALL** | `pp-vox-get-50-of-vote = No` | 98.07% | `b060101fc1f8` |
