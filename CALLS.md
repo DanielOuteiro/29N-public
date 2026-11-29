@@ -1,8 +1,8 @@
 # Live Calls — Spain 29N General Election (2026-11-29)
 
 - **Genese (frozen model commitment):** `2026-11-29T17:50:05.402626Z` — `c9bd97d01e2b401bd611eaa37f1537136b414e14efd14d687dbf51f607d0f29c`
-- **Latest chain head:** `a4a3fc2353e4f8c05cedb31ee846229ac5d5a5366754a7f573ef95f08811a8a7` (8030 total chained records)
-- **Market calls emitted:** **50** (48 currently active)
+- **Latest chain head:** `6d6f66d05d4efed8cddeb2eb354974247fe103c891790bbeb6cb80f5f7982722` (8040 total chained records)
+- **Market calls emitted:** **52** (50 currently active)
 
 Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). Run `python3 verify_chain.py` to independently verify all SHA-256 hashes.
 
@@ -58,3 +58,5 @@ Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). R
 | 8003 | 20:44:47 | 21:44:47 | **WITHDRAWN** | `cca-wins-a-seat = Yes` | — | `80a4262bd81a` |
 | 8019 | 20:45:36 | 21:45:36 | **CALL** | `cadiz-winner = PP` | 97.37% | `6d022ed96aca` |
 | 8025 | 20:49:19 | 21:49:19 | **CALL** | `cuenca-winner = PP` | 97.36% | `6066b3d8880a` |
+| 8036 | 20:51:41 | 21:51:41 | **CALL** | `granada-winner = PP` | 97.43% | `222c4dc0ecd5` |
+| 8037 | 20:51:41 | 21:51:41 | **CALL** | `la-rioja-winner = PP` | 98.09% | `6148cfc7b7af` |
