@@ -1,7 +1,7 @@
 # Live Calls — Spain 29N General Election (2026-11-29)
 
 - **Genese (frozen model commitment):** `2026-11-29T17:50:05.402626Z` — `c9bd97d01e2b401bd611eaa37f1537136b414e14efd14d687dbf51f607d0f29c`
-- **Latest chain head:** `6e8f4ceca1a85aeb5c50580ac2ef4789817b58bb436dca2499750b2f8faab00a` (8210 total chained records)
+- **Latest chain head:** `f262bc79cf963d01782ac748391ba707a4b8788d1660fda59dbcd3ed16b2e97a` (8211 total chained records)
 - **Market calls emitted:** **68** (66 currently active)
 
 Every row below is cryptographically anchored in [`chain.jsonl`](chain.jsonl). Run `python3 verify_chain.py` to independently verify all SHA-256 hashes.
